@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cs6edwxoeoq2w"]
 
-[ext_resource type="PackedScene" uid="uid://chk61ddld0h8o" path="res://Scripts/Player/player.tscn" id="1_mg30j"]
+[ext_resource type="PackedScene" uid="uid://chk61ddld0h8o" path="res://Scenes/Player/player.tscn" id="1_mg30j"]
 
 [node name="Week3" type="Node2D" unique_id=1991955892]
 
