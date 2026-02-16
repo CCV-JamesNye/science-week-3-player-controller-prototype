@@ -24,5 +24,5 @@ func _process(delta: float) -> void:
 	if Input.is_action_pressed("move_up"):
 		direction.y -= 1
 	
-	position += direction.normalized() * speed * delta
+	position += direction * speed * delta
 	pass
