@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://chk61ddld0h8o"]
 
+[ext_resource type="Script" uid="uid://dw1ochyboqt0i" path="res://Scenes/Player/Scripts/player_movement.gd" id="1_a3d8c"]
 [ext_resource type="Texture2D" uid="uid://doggd0h7lhjck" path="res://icon.svg" id="1_mcdtu"]
 
 [node name="Player" type="Node2D" unique_id=1913326978]
+script = ExtResource("1_a3d8c")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2093967795]
 texture = ExtResource("1_mcdtu")
