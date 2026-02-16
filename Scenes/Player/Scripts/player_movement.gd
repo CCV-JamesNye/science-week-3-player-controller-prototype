@@ -1,13 +1,14 @@
 extends Node2D
 
+# Determines how fast the Player will move
+var speed : float = 200
+
 # Stores current direction
 var direction : Vector2 = Vector2.ZERO
-
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
-
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -20,5 +21,6 @@ func _process(delta: float) -> void:
 		direction.y += 1
 	if Input.is_action_pressed("move_up"):
 		direction.y -= 1
-	print(direction)
+	
+	position += direction * speed * delta
 	pass
