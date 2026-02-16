@@ -1,7 +1,7 @@
 extends Node2D
 
 # Determines how fast the Player will move
-var speed : float = 200
+var speed : float = 350
 
 
 
