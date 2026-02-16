@@ -1,6 +1,6 @@
 extends Node2D
 
-# Stores direction
+# Stores current direction
 var direction : Vector2
 
 
