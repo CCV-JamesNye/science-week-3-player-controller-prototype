@@ -1,7 +1,7 @@
 extends Node2D
 
 # Stores current direction
-var direction : Vector2
+var direction : Vector2 = Vector2.ZERO
 
 
 # Called when the node enters the scene tree for the first time.
